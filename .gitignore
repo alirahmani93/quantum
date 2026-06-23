@@ -1,0 +1,7 @@
+.idea
+.env
+.vscode
+.code
+.venv/
+venv/
+
